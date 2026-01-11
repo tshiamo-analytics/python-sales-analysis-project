@@ -1,4 +1,4 @@
-# 🐍 Python Sales Data Analysis
+# Python Sales Data Analysis
 
 ## 📊 Project Overview
 This project demonstrates hands-on data analysis using Python. The goal was to explore, analyze, and extract insights from a sales dataset using SQL-style logic in Python.
